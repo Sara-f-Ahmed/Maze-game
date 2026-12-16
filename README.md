@@ -4,7 +4,7 @@ Our project utilizes a DE1-SoC FPGA to create a maze game where using a PS/2 key
 
 Duck Maze Game
 
-A maze game written in Verilog for the DE1-SoC FPGA board, built for ECE241 (Digital Systems, University of Toronto) by Claire Yang and Sara Ahmed.
+A maze game written in Verilog for the DE1-SoC FPGA board, built for ECE241 (Digital Systems, University of Toronto) by Sara Ahmed And Claire Yang
 
 Guide the duck through the maze, pick up the key and reach the exit within 2 minutes.
 
