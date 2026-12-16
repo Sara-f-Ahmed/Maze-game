@@ -57,8 +57,7 @@ Module
   - Fix: Held coordinates, erase, write and keyPass for one more clock
 
 
-//
 - Problem: Full-screen images displayed incorrectly	
-- Fix: Moved to 9-bit colour and resized to 160x120 before MIF conversion
+  - Fix: Moved to 9-bit colour and resized to 160x120 before MIF conversion
 
 
