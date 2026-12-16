@@ -39,19 +39,29 @@ Module
 - Problem: A wall was detected even on the path	
 - Fix: Swapped the wall and path values
 
+
+//
 - Problem: Key was too far to reach before the time limit	
 - Fix: Moved the key
 
+
+//
 - Problem: Player could leave the start and walk around the maze
 - Fix: Limited the vertical coordinates
 
+
+//
 - Problem: Extra duck drawn after a hard reset
 - Fix: Adjusted reset and screen-state control
 
+
+//
 - Problem:Duck not drawing or erasing properly	
 - Fix: Held coordinates, erase, write and keyPass for one more clock
 
-Problem: Full-screen images displayed incorrectly	
-Fix: Moved to 9-bit colour and resized to 160x120 before MIF conversion
+
+//
+- Problem: Full-screen images displayed incorrectly	
+- Fix: Moved to 9-bit colour and resized to 160x120 before MIF conversion
 
 
