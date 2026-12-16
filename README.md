@@ -61,6 +61,6 @@ Module
   - Fix: Moved to 9-bit colour and resized to 160x120 before MIF conversion
  
 Note:
-- VGA Adapter code is not included as it was written by 241 Course Instructors. 
+- Code not included due to academic policy.
 
 
