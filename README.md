@@ -33,31 +33,28 @@ Module
 - object:	Movement, drawing, collision and key logic
 - game_timer:	Time limit
 - screen_image_drawer:	Full-screen images from ROM
-- :chest_drawer	Treasure chest sprite
+- chest_drawer:	Treasure chest sprite
 
 **Debugging log**
 - Problem: A wall was detected even on the path	
-- Fix: Swapped the wall and path values
+  - Fix: Swapped the wall and path values
 
 
-//
 - Problem: Key was too far to reach before the time limit	
-- Fix: Moved the key
+  - Fix: Moved the key
 
 
-//
 - Problem: Player could leave the start and walk around the maze
 - Fix: Limited the vertical coordinates
 
 
-//
+
 - Problem: Extra duck drawn after a hard reset
-- Fix: Adjusted reset and screen-state control
+  - Fix: Adjusted reset and screen-state control
 
 
-//
 - Problem:Duck not drawing or erasing properly	
-- Fix: Held coordinates, erase, write and keyPass for one more clock
+  - Fix: Held coordinates, erase, write and keyPass for one more clock
 
 
 //
