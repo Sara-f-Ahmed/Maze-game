@@ -1,0 +1,28 @@
+
+WIDTH=9;
+DEPTH=16;
+
+ADDRESS_RADIX=UNS;
+DATA_RADIX=HEX;
+
+CONTENT BEGIN
+    0  : 03F;
+    1  : 1FF;
+    2  : 000;
+    3  : 03F;
+
+    4  : 1FF;
+    5  : 1FF;
+    6  : 1FF;
+    7  : 1D8;
+
+    8  : 1FF;
+    9  : 1FF;
+    10 : 1FF;
+    11 : 03F;
+
+    12 : 03F;
+    13 : 1F8;
+    14 : 03F;
+    15 : 03F;
+END;
